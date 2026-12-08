@@ -6,3 +6,8 @@ theme: jekyll-theme-primer
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
+defaults:
+  - scope:
+      path: "google5df973102bb78ef3.html"
+    values:
+      sitemap: false
