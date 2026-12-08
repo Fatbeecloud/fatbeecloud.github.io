@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fatbeecloud.github.io/sitemap.xml
